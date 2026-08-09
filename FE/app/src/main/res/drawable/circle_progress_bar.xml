@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Nền vòng tròn -->
+    <item android:id="@android:id/background">
+        <shape
+            android:innerRadiusRatio="3"
+            android:shape="ring"
+            android:thicknessRatio="15"
+            android:useLevel="false">
+            <solid android:color="#F1F5F9" />
+        </shape>
+    </item>
+    <!-- Vòng tròn tiến trình -->
+    <item android:id="@android:id/progress">
+        <rotate
+            android:fromDegrees="270"
+            android:pivotX="50%"
+            android:pivotY="50%"
+            android:toDegrees="270">
+            <shape
+                android:innerRadiusRatio="3"
+                android:shape="ring"
+                android:thicknessRatio="15"
+                android:useLevel="true">
+                <gradient
+                    android:endColor="#2E7D32"
+                    android:startColor="#4ADE80"
+                    android:type="linear" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>
