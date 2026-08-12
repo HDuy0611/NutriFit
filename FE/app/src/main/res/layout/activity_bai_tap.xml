@@ -60,7 +60,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
                             android:scaleType="centerCrop"
-                            android:src="@drawable/ic_launcher_background" />
+                            android:src="@drawable/nhom_co_nguc" />
                         <View
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
@@ -96,7 +96,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
                             android:scaleType="centerCrop"
-                            android:src="@drawable/ic_launcher_background" />
+                            android:src="@drawable/nhom_co_bung" />
                         <View
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
@@ -140,7 +140,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
                             android:scaleType="centerCrop"
-                            android:src="@drawable/ic_launcher_background" />
+                            android:src="@drawable/nhom_co_tay" />
                         <View
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
@@ -176,7 +176,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
                             android:scaleType="centerCrop"
-                            android:src="@drawable/ic_launcher_background" />
+                            android:src="@drawable/nhom_co_vai" />
                         <View
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
@@ -220,7 +220,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
                             android:scaleType="centerCrop"
-                            android:src="@drawable/ic_launcher_background" />
+                            android:src="@drawable/nhom_co_chan" />
                         <View
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
@@ -256,7 +256,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
                             android:scaleType="centerCrop"
-                            android:src="@drawable/ic_launcher_background" />
+                            android:src="@drawable/nhom_co_mong" />
                         <View
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
@@ -291,7 +291,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:scaleType="centerCrop"
-                        android:src="@drawable/ic_launcher_background" />
+                        android:src="@drawable/nhom_co_cardio" />
                     <View
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
