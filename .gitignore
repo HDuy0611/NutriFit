@@ -23,9 +23,6 @@ API/appsettings.json
 API/appsettings.Development.json
 BE/appsettings.json
 
-# Ảnh đại diện người dùng upload lúc test, không phải code
-API/wwwroot/avatars/
-
 # IDE / OS chung
 .idea/
 .vs/

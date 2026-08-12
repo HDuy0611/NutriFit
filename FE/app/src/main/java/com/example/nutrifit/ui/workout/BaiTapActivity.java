@@ -26,7 +26,7 @@ public class BaiTapActivity extends AppCompatActivity {
 
         TextView tvToolbarTitle = findViewById(R.id.tvToolbarTitle);
         if (tvToolbarTitle != null) {
-            tvToolbarTitle.setText("Danh sách các bài tập"); // Đổi chữ theo từng trang
+            tvToolbarTitle.setText("Dach sách các bài tập"); // Đổi chữ theo từng trang
         }
 
         // TÚM CỔ CÁI AVATAR VÀ BẮT NÓ TÀNG HÌNH
