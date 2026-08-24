@@ -10,18 +10,14 @@ FE/captures/
 FE/.externalNativeBuild/
 FE/.cxx/
 
-# .NET (API, BE)
+# .NET (API)
 API/bin/
 API/obj/
 API/.vs/
-BE/bin/
-BE/obj/
-BE/.vs/
 
 # Bí mật: các file này chứa mật khẩu DB thật, không đưa lên GitHub
 API/appsettings.json
 API/appsettings.Development.json
-BE/appsettings.json
 
 # IDE / OS chung
 .idea/
